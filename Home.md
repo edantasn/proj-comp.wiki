@@ -4,6 +4,23 @@ Compiladores são programas complexos que visam a modificação de um código fo
 Este projeto se foca na criação de um analisador léxico e semântico com o uso de Flex e Bison, e posterior impressão de uma arvore sintática e-naria.
 
 # Analisador Léxico
-## A linguagem de apoio
-A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural, além de ser uma das mais populares. Escolhemos C devido a possuir já experiência com a mesma, facilitando adaptação ao código necessário e para adaptação dos tokens.
+## Definição
+A analise léxica (_scanner)_ trata-se de analisar a entrada de caracteres e com isso produzir uma sequencia de símbolos chamados _tokens_ que podem ser manipulados pelo parser (um leitor). Esta é uma forma de verificar se existe algum caractere que não faz parte do alfabeto definido por nós e também de reconhecer palavras reservadas, constantes e outras palavras pertencentes a linguagem de programação.
 
+## O alfabeto
+Pode-se definir tokens que serão reconhecidos durante a analise léxica. Os tokens nada mais são que uma sequencia de caracteres (strings) os quais podem ser manipulado por um analisador sintático, fornecendo significado a eles.
+No nosso alfabeto estão definidos os seguintes tokens:
+
+`MAIN, INT, EXP, IF, WHILE, RETURN`
+
+## Analise Sintática
+
+## Analise Semântica
+
+
+
+# A linguagem de base
+A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural. Escolhemos C devido a possuir já experiência com a mesma, facilitando adaptação ao código necessário e para adaptação dos tokens.
+### Definições
+
+***
