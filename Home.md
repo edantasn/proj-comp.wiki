@@ -17,10 +17,8 @@ No nosso alfabeto estão definidos os seguintes tokens:
 
 ## Analise Semântica
 
-
-
 # A linguagem de base
 A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural. Escolhemos C devido a possuir já experiência com a mesma, facilitando adaptação ao código necessário e para adaptação dos tokens.
-### Definições
+## Definições
 
-***
+# O Projeto
