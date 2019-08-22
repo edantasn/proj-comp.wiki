@@ -26,3 +26,5 @@ A linguagem C é uma linguagem de programação de proposito geral, estruturada,
 ## Nosso analisador Sintático
 Através do uso de Bison no arquivo parser.y via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contem a tabela de símbolos referentes ao nosso código fonte e demais funções.
 
+## Nosso analisador semântico
+Semelhante ao passo acima, utilizamos Flex para gerar a semântica do nosso analisador através do comando `flex analisador.l` O arquivo _analisador.l_ importar como biblioteca os arquivos gerados pelo parser do bison, assim temos como saída um arquivo `lex.yy.c`.
