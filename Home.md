@@ -1,9 +1,9 @@
 # Introdução
-Compiladores são programas complexos que visam a modificação de um código fonte escrito em alto nível (entendível por humanos) para código de maquina. Para fazer isso eles trabalham em diversas etapas na transformação do código original. As etapas se desdobram na criação de um parser em conjunto com uma tabelas de símbolos, criação de uma arvore de analise sintática (ADA), conversão desta para uma Arvore de analise Semântica (ASA), modificação dos expressões para a notação polonesa (NP), geração de código intermediário (GCI), geração de código objeto (GCO), otimização e por fim a interpretação desse código objeto por uma p-code machine, que é capaz de gerar os comandos em assembler interpretados pela máquina.
+Compiladores são programas complexos que visam a modificação de um código fonte escrito em alto nível (entendível por humanos) para linguagem de maquina. Para fazer isso eles trabalham em diversas etapas na transformação do código original. As etapas se desdobram na criação de um parser em conjunto com uma tabelas de símbolos, criação de uma arvore de analise sintática (ADA), conversão desta para uma Arvore de analise Semântica (ASA), modificação dos expressões para a notação polonesa (NP), geração de código intermediário (GCI), geração de código objeto (GCO), otimização e por fim a interpretação desse código objeto por uma p-code machine, que é capaz de gerar os comandos em assembler interpretados pela máquina.
 
 Este projeto se foca na criação de um analisador léxico e semântico com o uso de Flex e Bison, e posterior impressão de uma arvore sintática e-naria.
 
-# Analisador Léxico
+# O Analisador Léxico
 ## Definição
 A analise léxica (_scanner)_ trata-se de analisar a entrada de caracteres e com isso produzir uma sequencia de símbolos chamados _tokens_ que podem ser manipulados pelo parser (um leitor). Esta é uma forma de verificar se existe algum caractere que não faz parte do alfabeto definido por nós e também de reconhecer palavras reservadas, constantes e outras palavras pertencentes a linguagem de programação.
 
@@ -22,3 +22,7 @@ A linguagem C é uma linguagem de programação de proposito geral, estruturada,
 ## Definições
 
 # O Projeto
+
+## Nosso analisador Sintático
+Através do uso de Bison no arquivo parser.y via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contem a tabela de símbolos referentes ao nosso código fonte e demais funções.
+
