@@ -9,7 +9,7 @@ A analise léxica (_scanner)_ trata-se de analisar a entrada de caracteres e com
 
 ## O alfabeto
 Pode-se definir tokens que serão reconhecidos durante a analise léxica. Os tokens nada mais são que uma sequencia de caracteres (strings) os quais podem ser manipulado por um analisador sintático, fornecendo significado a eles.
-No nosso alfabeto estão definidos os seguintes tokens:
+No nosso alfabeto estão definidos tokens para números, 
 
 `MAIN, INT, EXP, IF, WHILE, RETURN`
 
