@@ -1,7 +1,7 @@
 # Introdução
 Compiladores são programas complexos que visam a modificação de um código fonte escrito em alto nível (entendível por humanos) para linguagem de maquina. Para fazer isso eles trabalham em diversas etapas na transformação do código original. As etapas se desdobram na criação de um parser em conjunto com uma tabelas de símbolos, criação de uma arvore de analise sintática (ADA), conversão desta para uma Arvore de analise Semântica (ASA), modificação dos expressões para a notação polonesa (NP), geração de código intermediário (GCI), geração de código objeto (GCO), otimização e por fim a interpretação desse código objeto por uma p-code machine, que é capaz de gerar os comandos em assembler interpretados pela máquina.
 
-Este projeto se foca na criação de um analisador léxico e semântico com o uso de Flex e Bison, e posterior impressão de uma arvore sintática e-naria.
+Este projeto se foca na criação de um analisador léxico, sintático e semântico com o auxilio de Flex, Bison, e posterior impressão de uma arvore sintática e-naria.
 
 # O Analisador Léxico
 ## Definição
@@ -9,16 +9,14 @@ A analise léxica (_scanner)_ trata-se de analisar a entrada de caracteres e com
 
 ## O alfabeto
 Pode-se definir tokens que serão reconhecidos durante a analise léxica. Os tokens nada mais são que uma sequencia de caracteres (strings) os quais podem ser manipulado por um analisador sintático, fornecendo significado a eles.
-No nosso alfabeto estão definidos tokens para números, 
-
-`MAIN, INT, EXP, IF, WHILE, RETURN`
+No nosso alfabeto estão definidos tokens para números,identificadores de tipo, palavras reservadas do C, operadores.
 
 ## Analise Sintática
 
 ## Analise Semântica
 
 # A linguagem de base
-A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural. Escolhemos C devido a possuir já experiência com a mesma, facilitando adaptação ao código necessário e para adaptação dos tokens.
+A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural. Escolhemos C devido a possuir já experiência com a mesma, facilitando adaptação ao código necessário e para uso dos tokens.
 ## Definições
 
 # O Projeto
