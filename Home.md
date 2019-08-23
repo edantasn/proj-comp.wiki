@@ -63,11 +63,17 @@ Operador | Função
 Operador   | Função
 -----------| --------------
   '&&'     | AND
-  '||'     | OR
+  '`||`'     | OR
   '!'      | NOT
 
 ### Condicionais
-if, else, switch
+`if(exp){};  
+
+else{};  
+switch(exp){
+  case:
+  break;
+}`
 
 ### Repetição
 while, for, do while
