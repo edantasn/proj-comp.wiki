@@ -3,26 +3,27 @@ Compiladores são programas complexos que visam a modificação de um código fo
 
 Este projeto se foca na criação de um analisador léxico, sintático e semântico com o auxilio de Flex, Bison, e posterior impressão de uma arvore sintática e-naria.
 
-# O Analisador Léxico
-## Definição
+## O Analisador Léxico
 A analise léxica (_scanner)_ trata-se de analisar a entrada de caracteres e com isso produzir uma sequencia de símbolos chamados _tokens_ que podem ser manipulados pelo parser (um leitor). Esta é uma forma de verificar se existe algum caractere que não faz parte do alfabeto definido por nós e também de reconhecer palavras reservadas, constantes e outras palavras pertencentes a linguagem de programação.
 
 ## O alfabeto
 Pode-se definir tokens que serão reconhecidos durante a analise léxica. Os tokens nada mais são que uma sequencia de caracteres (strings) os quais podem ser manipulado por um analisador sintático, fornecendo significado a eles.
-No nosso alfabeto estão definidos tokens para números,identificadores de tipo, palavras reservadas do C, operadores.
 
 ## Analise Sintática
 
 ## Analise Semântica
 
-# A linguagem de base
+## A linguagem de base
 A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural. Escolhemos C devido a possuir já experiência com a mesma, facilitando adaptação ao código necessário e para uso dos tokens.
+
 ## Definições
 
 # O Projeto
+
+## Nosso analisador lexico
+Utilizamos Flex para gerar as regras de reconhecimento de tokens através do comando `flex analisador.l` O arquivo _analisador.l_ importa como biblioteca os arquivos gerados pelo parser do bison, assim temos como saída um arquivo `lex.yy.c`.
 
 ## Nosso analisador Sintático
 Através do uso de Bison no arquivo parser.y via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contem a tabela de símbolos referentes ao nosso código fonte e demais funções.
 
 ## Nosso analisador semântico
-Semelhante ao passo acima, utilizamos Flex para gerar a semântica do nosso analisador através do comando `flex analisador.l` O arquivo _analisador.l_ importar como biblioteca os arquivos gerados pelo parser do bison, assim temos como saída um arquivo `lex.yy.c`.
