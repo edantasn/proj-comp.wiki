@@ -78,6 +78,7 @@ while, for, do while
 Utilizamos Flex para gerar as regras de reconhecimento de tokens através do comando `flex analisador.l` O arquivo _analisador.l_ importa como biblioteca os arquivos gerados pelo parser do bison, assim temos como saída um arquivo `lex.yy.c`.
 
 ## Nosso analisador Sintático
-Através do uso de Bison no arquivo parser.y via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contem a tabela de símbolos referentes ao nosso código fonte e demais funções.
+Através do uso de Bison no arquivo parser.y via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contém a tabela de símbolos referentes ao nosso código fonte e demais funções.
 
 ## Nosso analisador semântico
+Afim de definir regras para que a construção da árvore de sintaxe fosse feita respeitando as precedências, como multiplicação e soma, e as operações determinadas, definimos uma gramática.
