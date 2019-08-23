@@ -67,8 +67,7 @@ Operador   | Função
   '!'      | NOT
 
 ### Condicionais
-`if(exp){}`  
-`else{}`  
+`if(exp){}` <br /> `else{}`  
 `switch(exp){}  case:  break;`
 
 ### Repetição
