@@ -13,7 +13,7 @@ Pode-se definir tokens que serão reconhecidos durante a analise léxica. Os tok
 A analise sintática _parsing_ determinar se uma cadeia de símbolos léxicos pode ser gerada por uma gramática, transformando a cadeia em uma estrutura de dados, usualmente uma arvore.
 
 ## Analise Semântica
-
+Terceira etapa no processo de compilação, essa analise é responsável por apontar expressões que quebram a gramatica definida. A semântica de uma sentença seria o significado assumido por ela em um determinado contexto.
 
 # A linguagem de base
 
@@ -63,20 +63,14 @@ Operador | Função
 Operador   | Função
 -----------| --------------
   '&&'     | AND
-  '`||`'     | OR
+  '||'     | OR
   '!'      | NOT
 
 ### Condicionais
-`if(exp){};`  
-`else{};`  
-`switch(exp){`  
-  `case:
-  break;
-}`
+if, else, switch
 
 ### Repetição
-
-`while(condicional){}`  `for(declaração;condicional;exp){}`  `do{} while(condicional)`
+while, for, do while
 
 # O Projeto
 
@@ -84,6 +78,6 @@ Operador   | Função
 Utilizamos Flex para gerar as regras de reconhecimento de tokens através do comando `flex analisador.l` O arquivo _analisador.l_ importa como biblioteca os arquivos gerados pelo parser do bison, assim temos como saída um arquivo `lex.yy.c`.
 
 ## Nosso analisador Sintático
-Através do uso de **Bison** no arquivo _parser.y_ via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contem a tabela de símbolos referentes ao nosso código fonte e demais funções.
+Através do uso de Bison no arquivo parser.y via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contem a tabela de símbolos referentes ao nosso código fonte e demais funções.
 
 ## Nosso analisador semântico
