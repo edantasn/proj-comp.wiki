@@ -1,23 +1,23 @@
 # Introdução
-Compiladores são programas complexos que visam a modificação de um código fonte escrito em alto nível (entendível por humanos) para linguagem de maquina. Para fazer isso eles trabalham em diversas etapas na transformação do código original. As etapas se desdobram na criação de um parser em conjunto com uma tabelas de símbolos, criação de uma arvore de analise sintática (ADA), conversão desta para uma Arvore de analise Semântica (ASA), modificação dos expressões para a notação polonesa (NP), geração de código intermediário (GCI), geração de código objeto (GCO), otimização e por fim a interpretação desse código objeto por uma p-code machine, que é capaz de gerar os comandos em assembler interpretados pela máquina.
+Compiladores são programas complexos que visam a modificação de um código fonte escrito em alto nível (entendível por humanos) para linguagem de máquina. Para fazer isso eles trabalham em diversas etapas na transformação do código original. As etapas se desdobram na criação de um parser em conjunto com uma tabelas de símbolos, criação de uma arvore de análise sintática (ADA), conversão desta para uma Árvore de Análise Semântica (ASA), modificação das expressões para a Notação Polonesa (NP), geração de código intermediário (GCI), geração de código objeto (GCO), otimização e por fim, a interpretação desse código objeto por uma p-code machine, que é capaz de gerar os comandos em assembler interpretados pela máquina.
 
-Este projeto se foca na criação de um analisador léxico, sintático e semântico com o auxilio de Flex, Bison, e posterior impressão de uma arvore sintática e-naria.
+Este projeto se foca na criação de um analisador léxico, sintático e semântico com o auxilio de Flex, Bison, e posterior impressão de uma árvore sintática n-ária.
 
 ## O Analisador Léxico
-A analise léxica (_scanner)_ trata-se de analisar a entrada de caracteres e com isso produzir uma sequencia de símbolos chamados _tokens_ que podem ser manipulados pelo parser (um leitor). Esta é uma forma de verificar se existe algum caractere que não faz parte do alfabeto definido por nós e também de reconhecer palavras reservadas, constantes e outras palavras pertencentes a linguagem de programação.
+A análise léxica (_scanner)_ trata-se de analisar a entrada de caracteres e com isso produzir uma sequência de símbolos chamados _tokens_ que podem ser manipulados pelo parser (um leitor). Esta é uma forma de verificar se existe algum caractere que não faz parte do alfabeto definido por nós e também de reconhecer palavras reservadas, constantes e outras palavras pertencentes à linguagem de programação.
 
 ## O alfabeto
-Pode-se definir tokens que serão reconhecidos durante a analise léxica. Os tokens nada mais são que uma sequencia de caracteres (strings) os quais podem ser manipulado por um analisador sintático, fornecendo significado a eles.
+Pode-se definir tokens que serão reconhecidos durante a análise léxica. Os tokens nada mais são que uma sequência de caracteres (strings) os quais podem ser manipulados por um analisador sintático, fornecendo significado a eles.
 
-## Analise Sintática
-A analise sintática _parsing_ determinar se uma cadeia de símbolos léxicos pode ser gerada por uma gramática, transformando a cadeia em uma estrutura de dados, usualmente uma arvore.
+## Análise Sintática
+A análise sintática _parsing_ determina se uma cadeia de símbolos léxicos pode ser gerada por uma gramática, transformando a cadeia em uma estrutura de dados, usualmente uma árvore.
 
-## Analise Semântica
-Terceira etapa no processo de compilação, essa analise é responsável por apontar expressões que quebram a gramatica definida. A semântica de uma sentença seria o significado assumido por ela em um determinado contexto.
+## Análise Semântica
+Terceira etapa no processo de compilação, essa análise é responsável por apontar expressões que quebram a gramática definida. A semântica de uma sentença seria o significado assumido por ela em um determinado contexto.
 
 # A linguagem de base
 
-A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural. Escolhemos C devido a possuir já experiência com a mesma, facilitando adaptação ao código necessário e para uso dos tokens.
+A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural. Escolhemos C devido a familiaridade de comandos e conhecida experiência com a mesma, facilitando a adaptação ao código necessário e para uso dos tokens.
 
 ## Definições da linguagem C
 
@@ -50,9 +50,9 @@ Operador  | Função
 
 Operador | Função
 ---------| --------------
-   '>'     | Maior
+   '>'     | Maior que
    '>='    | Maior ou igual
-   '<'     | Menor
+   '<'     | Menor que
    '<='    | Menor ou igual
    '=='    | Igual
    '!='    | Diferente
