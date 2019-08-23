@@ -10,17 +10,58 @@ A analise léxica (_scanner)_ trata-se de analisar a entrada de caracteres e com
 Pode-se definir tokens que serão reconhecidos durante a analise léxica. Os tokens nada mais são que uma sequencia de caracteres (strings) os quais podem ser manipulado por um analisador sintático, fornecendo significado a eles.
 
 ## Analise Sintática
+A analise sintática _parsing_ determinar se uma cadeia de símbolos léxicos pode ser gerada por uma gramática, transformando a cadeia em uma estrutura de dados, usualmente uma arvore.
 
 ## Analise Semântica
 
-## A linguagem de base
+
+# A linguagem de base
+
 A linguagem C é uma linguagem de programação de proposito geral, estruturada, imperativa e procedural. Escolhemos C devido a possuir já experiência com a mesma, facilitando adaptação ao código necessário e para uso dos tokens.
 
-## Definições
+## Definições da linguagem C
+
+### Tipos de dados:
+
+* `char`
+* `int`
+* `float`
+* `double`
+
+Podemos alcançar as variantes desses tipos adicionando modificadores `unsigned` `long` e `short` antes da definição do tipo.
+
+### Operadores:
+
+Operador | Função
+---------| ------
+   '+'   | Adição
+   '-'   | Subtração
+   '*'   | Multiplicação
+   '/'   | Divisão
+
+### Operadores relacionais
+
+Operador | Função
+---------| --------------
+   '>'     | Maior
+   '>='    | Maior ou igual
+   '<'     | Menor
+   '<='    | Menor ou igual
+   '=='    | Igual
+   '!='    | Diferente
+
+
+### Operadores lógico
+
+Operador | Função
+---------| --------------
+  &&     | AND
+  ||     | OR
+  !      | NOT
 
 # O Projeto
 
-## Nosso analisador lexico
+## Nosso analisador léxico
 Utilizamos Flex para gerar as regras de reconhecimento de tokens através do comando `flex analisador.l` O arquivo _analisador.l_ importa como biblioteca os arquivos gerados pelo parser do bison, assim temos como saída um arquivo `lex.yy.c`.
 
 ## Nosso analisador Sintático
