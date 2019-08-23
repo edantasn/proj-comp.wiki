@@ -39,6 +39,13 @@ Operador | Função
    '*'   | Multiplicação
    '/'   | Divisão
 
+### Operadores unários
+
+Operador  | Função
+----------| ------
+   '++'   | Adição
+   '--'   | Subtração
+
 ### Operadores relacionais
 
 Operador | Função
@@ -53,11 +60,11 @@ Operador | Função
 
 ### Operadores lógico
 
-Operador | Função
----------| --------------
-  &&     | AND
-  ||     | OR
-  !      | NOT
+Operador   | Função
+-----------| --------------
+  '&&'     | AND
+  '||'     | OR
+  '!'      | NOT
 
 # O Projeto
 
