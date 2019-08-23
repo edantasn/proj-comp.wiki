@@ -66,6 +66,12 @@ Operador   | Função
   '||'     | OR
   '!'      | NOT
 
+### Condicionais
+if, else, switch
+
+### Repetição
+while, for, do while
+
 # O Projeto
 
 ## Nosso analisador léxico
