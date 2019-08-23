@@ -67,16 +67,16 @@ Operador   | Função
   '!'      | NOT
 
 ### Condicionais
-`if(exp){};  
-
-else{};  
-switch(exp){
-  case:
+`if(exp){};`  
+`else{};`  
+`switch(exp){`  
+  `case:
   break;
 }`
 
 ### Repetição
-while, for, do while
+
+`while(condicional){}`  `for(declaração;condicional;exp){}`  `do{} while(condicional)`
 
 # O Projeto
 
@@ -84,6 +84,6 @@ while, for, do while
 Utilizamos Flex para gerar as regras de reconhecimento de tokens através do comando `flex analisador.l` O arquivo _analisador.l_ importa como biblioteca os arquivos gerados pelo parser do bison, assim temos como saída um arquivo `lex.yy.c`.
 
 ## Nosso analisador Sintático
-Através do uso de Bison no arquivo parser.y via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contem a tabela de símbolos referentes ao nosso código fonte e demais funções.
+Através do uso de **Bison** no arquivo _parser.y_ via comando `bison -d parser.y` o mesmo gera dois arquivos `parser.tab.h` e `parser.tab.c`, que contem a tabela de símbolos referentes ao nosso código fonte e demais funções.
 
 ## Nosso analisador semântico
